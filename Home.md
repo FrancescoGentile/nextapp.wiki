@@ -64,5 +64,20 @@ root
 
 ### Branching strategy 
 
+Il branch principale è il branch _main_ che contiene la versioni del frontend e del backend pronte per il deploy. Vi sono poi altri due long-lived branch, chiamati _frontend_ e _backend_, i quali contengono rispettivamente il codice del frontend e del backend non ancora pronto per essere rilasciato. 
+
+Qualora sia necessario aggiungere nuove feature al frontend, viene creato un branch feature a partire dal _frontend_. Una volta terminata e verificata l'implementazione della feature, viene fatto il merge del branch feature sul branch _frontend_. 
+
+La strategia adottata per il backend rispecchia la modularità della sua architettura. In particolare, ogni modulo del backend ha un proprio long-lived branch (chiamato _branch-module_ dove module corrisponde al nome di quel modulo) che contiene il codice relativo a quel modulo. Qualora si voglia aggiungere una nuova feature a tale modulo, si procede tramite branch feature come per il frontend. Quando si ritiene che il codice di un modulo possa essere reso disponibile all'intero backend, viene fatto il merge del _branch-module_ sul _backend_. 
+
 ### 'Done' definition
 
+Per la definizione di 'done' abbiamo preso come riferimento quelle fornite dai seguenti siti: [Boost](https://www.boost.co.nz/blog/2019/05/definition-of-done-examples-and-tips), [Apiumhub](https://apiumhub.com/tech-blog-barcelona/definition-of-done-examples-software-projects/), [LeadingAgile](https://www.leadingagile.com/2017/02/definition-of-done/).
+
+1. Documentazione aggiornata
+2. Codice adeguatamente commentato
+3. Test funzionali scritti e passati
+4. Test funzionali eseguiti da almeno un altro membro del team
+5. Codice revisionato da un altro membro del team
+6. Eseguito il deploy del progetto su un ambiente di test analogo a quello di produzione
+7. Codice rilasciato sul branch _main_
