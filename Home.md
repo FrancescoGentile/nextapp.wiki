@@ -4,18 +4,23 @@
 
 ### Team members
 
-|         Name        	|                 Email                	|                          Github                         	|
-|:-------------------:	|:------------------------------------:	|:-------------------------------------------------------:	|
-|   Lorenzo Cereser   	|   lorenzo.cereser@studenti.unitn.it  	|        [lcereser6](https://github.com/lcereser6)        	|
-| Manuela Corte Pause 	| manuela.cortepause@studenti.unitn.it 	|     [ManuelaCorte](https://github.com/ManuelaCorte)     	|
-|   Riccardo Gennaro  	|  riccardo.gennaro@studenti.unitn.it  	|      [lallo-unitn](https://github.com/lallo-unitn)      	|
-| Francesco Gentile   	| francesco.gentile@studenti.unitn.it  	| [FrancescoGentile](https://github.com/FrancescoGentile) 	|
+|         Name        	| Matricola 	|                 Email                	|                          Github                         	|
+|:-------------------:	|:---------:	|:------------------------------------:	|:-------------------------------------------------------:	|
+|   Lorenzo Cereser   	|   209390  	|   lorenzo.cereser@studenti.unitn.it  	|        [lcereser6](https://github.com/lcereser6)        	|
+| Manuela Corte Pause 	|   209561  	| manuela.cortepause@studenti.unitn.it 	|     [ManuelaCorte](https://github.com/ManuelaCorte)     	|
+|   Riccardo Gennaro  	|   209272  	|  riccardo.gennaro@studenti.unitn.it  	|      [lallo-unitn](https://github.com/lallo-unitn)      	|
+| Francesco Gentile   	|   213480  	| francesco.gentile@studenti.unitn.it  	| [FrancescoGentile](https://github.com/FrancescoGentile) 	|
 
 ### Project idea 
 
 ### Links 
 * **Apiary**:
 * **Heroku**:
+* **Product backlog**:
+
+
+***
+
 
 ## Technical info
 
@@ -56,4 +61,8 @@ root
 |   |   |   | - room // service per la gestione delle stanze e la loro prenotazione 
 |   |   |   | - club // service per la gestione dei blub e dei channel
 ```
+
+### Branching strategy 
+
+### 'Done' definition
 
