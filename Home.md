@@ -25,7 +25,7 @@
 ## Technical info
 
 ### Architecture
-Per la realizzazione del frontend si è scelto di utilizzare il framework Vue.
+Per la realizzazione del frontend si è scelto di utilizzare il framework di JavaScript Vue.
 
 Per il backend si è scelto di adottare una strategia il più modulare possibile in modo tale che ciascun membro del team possa lavorare su una o più funzionalità senza intaccare il lavoro svolto dai suoi colleghi. Siccome il nostro progetto consiste di numerose funzionalità che sono però raggruppabili in tre macro categorie (gestione utente, gestione stanze, gestione club/channel), abbiamo basato la nostra architettura sull'idea del [Modular Monolith](http://www.kamilgrzybek.com/design/modular-monolith-primer/). In questo modo, le funzionalità di una macro categoria sono implementate dal _service_ corrispondente. I vari _service_ risultano così loosely coupled e, qualora necessitino di comunicare tra loro, tale comunicazione avviene in maniera asincrona tramite un EventBus. Dal momento che i vari _service_ devono essere eseguiti nello stesso processo, il gateway (che prende ispirazione dall'API Gateway nella microservice architecture) si occupa di inizializzare gli altri _service_ (facendo uso dei metodi che essi mettono a disposizione) e inizializza il router per dirottare 
 
