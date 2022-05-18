@@ -68,7 +68,9 @@ Il branch principale è il branch _main_ che contiene la versioni del frontend e
 
 Qualora sia necessario aggiungere nuove feature al frontend, viene creato un branch feature a partire dal _frontend_. Una volta terminata e verificata l'implementazione della feature, viene fatto il merge del branch feature sul branch _frontend_. 
 
-La strategia adottata per il backend rispecchia la modularità della sua architettura. In particolare, ogni modulo del backend ha un proprio long-lived branch (chiamato _branch-module_ dove module corrisponde al nome di quel modulo) che contiene il codice relativo a quel modulo. Qualora si voglia aggiungere una nuova feature a tale modulo, si procede tramite branch feature come per il frontend. Quando si ritiene che il codice di un modulo possa essere reso disponibile all'intero backend, viene fatto il merge del _branch-module_ sul _backend_. 
+La strategia adottata per il backend rispecchia la modularità della sua architettura. In particolare, ogni modulo del backend ha un proprio long-lived branch (chiamato _branch-module_ dove module corrisponde al nome di quel modulo) che contiene il codice relativo a quel modulo. Qualora si voglia aggiungere una nuova feature a tale modulo, si procede tramite branch feature come per il frontend. Fa eccezione il _backend-common_ in quanto, date le sue "dimensioni ridotte", abbiamo considerato sufficiente fare il commit di nuovi modelli direttamente sul branch stesso.
+
+Quando si ritiene che il codice di un modulo possa essere reso disponibile all'intero backend, viene fatto il merge del _branch-module_ sul _backend_. 
 
 ### 'Done' definition
 
