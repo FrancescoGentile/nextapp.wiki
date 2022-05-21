@@ -25,11 +25,16 @@
 ## Technical info
 
 ### Architecture
-Per la realizzazione del frontend si è scelto di utilizzare il framework di JavaScript Vue.
+Il frontend è realizzato come una Single Page Application facendo uso del framework Javascript Vue. 
 
-Per il backend si è scelto di adottare una strategia il più modulare possibile in modo tale che ciascun membro del team possa lavorare su una o più funzionalità senza intaccare il lavoro svolto dai suoi colleghi. Siccome il nostro progetto consiste in numerose funzionalità che sono però raggruppabili in tre macro categorie (gestione utente, gestione stanze, gestione club/channel), abbiamo basato la nostra architettura sull'idea del [Modular Monolith](http://www.kamilgrzybek.com/design/modular-monolith-primer/). In questo modo, le funzionalità di ogni macro categoria sono implementate dal _service_ corrispondente. I vari _service_ risultano così loosely coupled e, qualora necessitino di comunicare tra loro, tale comunicazione avviene in maniera asincrona tramite un EventBus. Dal momento che i vari _service_ devono essere eseguiti nello stesso processo, il gateway (che prende ispirazione dall'API Gateway nella microservice architecture) si occupa di inizializzare gli altri _service_ (facendo uso dei metodi che essi mettono a disposizione) e inizializza il router per dirottare 
+Per il backend si è scelto di adottare una strategia il più modulare possibile in modo tale che ciascun membro del team possa lavorare su una o più funzionalità senza intaccare il lavoro svolto dai suoi colleghi. Siccome il nostro progetto consiste in diverse funzionalità che sono però raggruppabili in tre macro categorie (gestione utenti, gestione stanze/prenotazioni, gestione club/channel), abbiamo basato la nostra architettura sull'idea del [Modular Monolith](http://www.kamilgrzybek.com/design/modular-monolith-primer/). Come si può evincere dal nome, tale architettura cerca di combinare i vantaggi di una microservice architecture (ossia la modularità e indipendenza delle parti) con quelli di una monolith architecture (bassa complessità per progetti di ridotte dimensioni), minimizzando al minimo i svantaggi della prima (ossia, la sua elevata complessità) e della seconda (l'elevata coesione delle componenti può rendere lo sviluppo più complesso nel lungo periodo). Per un confronto più dettaglio delle tre architetture rimandiamo al [seguente articolo](https://www.jrebel.com/blog/what-is-a-modular-monolith). 
 
-Per garantire la modularità anche all'interno di ogni _service_, abbiamo adottato l'hexagonal architecture (anche detta ports and adapters) per ciascuno di essi. Per maggiori dettagli, facciamo riferimento al seguente [articolo](https://blog.allegro.tech/2020/05/hexagonal-architecture-by-example.html).
+Come in una microservice architecture, ciascun _service_ implementa le funzionalità di una macro categoria. Vi sono pertanto tre _service_: ```user``` (per la gestione degli utenti e del proprio account), ```room``` (per la gestione delle aule e delle prenotazioni), ```club``` (per la gestione dei club e dei relativi eventi e notizie). Tali moduli (ad eccezione di ```club```, ancora da implementare) possono essere trovati sotto ```backend/src/modules/```. Per assicurarci che tali moduli fossero il più possibile _loosely coupled_, abbiamo deciso di rendere la comunicazione tra questi asincrona usando un approccio _event driven_ sfruttando un Event Bus. Anche lato database abbiamo deciso di garantire tale indipendenza utilizzando come una strategia _schema-per-service_ (il database usato dai vari servizi è suddiviso tra di essi solo dal punto di vista logico) e _data duplication_ (ogni servizio ha la propria copia di dati che gli servono per svolgere le proprie operazioni). 
+
+Dal momento che i vari moduli devono essere eseguiti nello stesso processo, abbiamo introdotto un modulo aggiuntivo, detto ```gateway``` (che prende ispirazione dall'API Gateway nelle microservice architecture), il quale si occupa di inizializzare gli altri _service_ (facendo uso dei metodi che essi mettono a disposizione) e di inizializzare un (Express) router per dirottare le richieste HTTP al modulo responsabile per la loro gestione. 
+
+All'interno di ciascun servizio, essi sono implementati con una _hexagonal architecture_ (anche detta _ports and adapters architecture_). L'idea alla base di tale architettura è quella di separare le componenti in tre parti: _application_, _domain_ e _infrastructure_. To continue.
+Per maggiori dettagli, facciamo riferimento al seguente [articolo](https://blog.allegro.tech/2020/05/hexagonal-architecture-by-example.html).
 
 ### Repository structure
 
@@ -83,3 +88,7 @@ Per la definizione di 'done' abbiamo preso come riferimento quelle fornite dai s
 5. Codice revisionato da un altro membro del team
 6. Eseguito il deploy del progetto su un ambiente di test analogo a quello di produzione
 7. Codice rilasciato sul branch _main_
+
+**Nota**. Nello sprint #1, i test non sono stati implementati ma soltano descritti in un Google Sheet. Per questo motivo, i punti 3 e 4 vengono sostituiti dai due punti seguenti:
+1. Test funzionali descritti da un membro del team (diverso da chi ha realizzato il relativo codice)
+2. Documentazione test revisionata dal creatore del codice 
