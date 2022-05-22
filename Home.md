@@ -33,35 +33,37 @@ Come in una microservice architecture, ciascun _service_ implementa le funzional
 
 Dal momento che i vari moduli devono essere eseguiti nello stesso processo, abbiamo introdotto un modulo aggiuntivo, detto ```gateway``` (che prende ispirazione dall'API Gateway nelle microservice architecture), il quale si occupa di inizializzare gli altri _service_ (facendo uso dei metodi che essi mettono a disposizione) e di inizializzare un (Express) router per dirottare le richieste HTTP al modulo responsabile per la loro gestione. 
 
-All'interno di ciascun servizio, essi sono implementati con una _hexagonal architecture_ (anche detta _ports and adapters architecture_). L'idea alla base di tale architettura è quella di separare le componenti in tre parti: _application_, _domain_ e _infrastructure_. To continue.
-Per maggiori dettagli, facciamo riferimento al seguente [articolo](https://blog.allegro.tech/2020/05/hexagonal-architecture-by-example.html).
+All'interno di ciascun servizio, essi sono implementati con una _hexagonal architecture_ (anche detta _ports and adapters architecture_). L'idea alla base di tale architettura è quella di separare le componenti in tre parti: _application_, _domain_ e _infrastructure_. Il domain contiene tutta la business logic, ossia gli _application service_ (non abbiamo distinto tra application e domain service come avviene nel Domain Driven Design) e le _domain entity_ (anche dette _model_). Per garantire il principio della _dependency inversion_ e far sì che la business logic sia indipendente dal "mondo esterno", essa definisce delle _port_ (implementate come interfacce) per comunicare con quest'ultimo. In particolare, le input port (o _driving port_) espongono le funzionalità del domain (ma non la loro implementazione), consentendo quindi ai dati di fluire dal primo verso il secondo. Le output port (o _driven port_) sono invece usate dall'application core per accedere a funzionalità del mondo esterno (ad esempio, una repository).
+
+Tali comunicazioni (mediate dalle porte) sono rese possibili dagli _adapter_. Gli inbound adapter (o application) sfruttano le input port per eseguire le funzionalità del domain sulla base degli input esterni. Nel nostro caso gli inbound adapter sono gli HTTP endpoints. Gli outbound adapters implementano le driven port in modo che la business logic possa usare tali servizi. In questo modo, il domain non deve preoccuparsi di come tali servizi siano implementati, ad esempio quale tipo di database si è scelto di usare, e tali modifiche sono limitate allàinfrastruttura. Nel nostro caso, gli inbound adapter sono il database e l'event broker. 
+
+Come database abbiamo scelto di usare un graph database (Neo4j) in quanto abbiamo ritenuto fosse una soluzione migliore per il nostro problema che prevede diverse relazioni tra le entità.
 
 ### Repository structure
 
 La repository contiene tutto il codice sia del frontend che del backend. Per quanto concerne il backend, ci siamo ispirati a tale [repository](https://github.com/mgce/modular-monolith-nodejs) per la sua organizzazione. In particolare, si tratta di una monorepo organizzata tramite [rush](https://github.com/microsoft/rushstack) dove ogni _service_ è un package separato dagli altri così che le dipendenze di uno non intacchino quelle di un altro. 
 
-Di seguito mostriamo una struttura semplificata della repository con qualche breve descrizione.
+Di seguito mostriamo una struttura semplificata della repository.
 
 ```
 root
-|
 | - frontend // codice per il frontend
 | - backend // codice per il backend
 |   | - rush.json // file per la gestione della monorepo
 |   | - src // folder con il codice sorgente del backend
-|   |   | - common // package contente modelli comuni a tutto il backend
+|   |   | - common // package contente modelli comuni a tutto il backend (errori, eventi, user-id)
 |   |   | - modules // folder contenente i diversi service
 |   |   |   | - user // service per la gestione degli utenti e l'autenticazione 
 |   |   |   |   | - application 
 |   |   |   |   |   | - rest // folder contenente gli HTTP endpoint
 |   |   |   |   | - domain
-|   |   |   |   |   | - errors
-|   |   |   |   |   | - events
-|   |   |   |   |   | - models
-|   |   |   |   |   | - ports
-|   |   |   |   |   | - services 
-|   |   |   |   | - infrastructure
-|   |   |   |   |   | - repository
+|   |   |   |   |   | - errors // errori emessi da questo modulo
+|   |   |   |   |   | - events 
+|   |   |   |   |   | - models // domain enities
+|   |   |   |   |   | - ports // definizione delle port come interfacce
+|   |   |   |   |   | - services // implementazione delle input port
+|   |   |   |   | - infrastructure // implementazione delle driven port
+|   |   |   |   |   | - repository 
 |   |   |   |   |   | - broker  
 |   |   |   | - room // service per la gestione delle stanze e la loro prenotazione 
 |   |   |   | - club // service per la gestione dei blub e dei channel
