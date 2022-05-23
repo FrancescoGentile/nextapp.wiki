@@ -27,3 +27,6 @@ In altri termini, facendo riferimento all'architettura descritta nella Wiki-Home
 Nel selezionare quali user story implementare in questo primo sprint abbiamo seguito le priorità che erano state assegnate. Abbiamo soltanto modificato la priorità di alcune user story: _eliminazione account_ (id: 5), _rimozione utente_ (id: 6), _visualizza info utente_ (id: 8), _rimozione sys-admin_ (id: 10). Tale scelta è motivata dal fatto che l'implementazione di tali user story è strettamente legata a quella dei moduli realizzati in questo sprint. Rispettare interamente le priorità assegnate avrebbe significato lasciare incompleti tali moduli e avere un modulo ```club``` con poche funzionalità (per di più incomplete). 
 
 Oltre a tali modifiche, abbiamo aggiunto una nuova user story, _visualizza info prenotazione_ (id: 52), in quanto l'utente per poter annullare una  prenotazione deve poterne vedere i dettagli. 
+
+## Test cases 
+- Google sheet: [descrizione test](https://docs.google.com/spreadsheets/d/1fOQEVd2lmIz0ozEmekuNdvsMEwUpqEQQBCYTTRbPvbw/edit?usp=sharing)
