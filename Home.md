@@ -76,7 +76,7 @@ root
 |   |   |   |   |   |   | - repository 
 |   |   |   |   |   |   | - broker  
 |   |   |   | - room // service per la gestione delle stanze e la loro prenotazione 
-|   |   |   | - club // service per la gestione dei blub e dei channel
+|   |   |   | - club // service per la gestione dei club e dei channel (sprint 2)
 ```
 
 ### Branching strategy 
