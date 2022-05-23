@@ -1,6 +1,6 @@
 # Welcome to NextApp
 
-## Introduzione 
+## Introduction
 
 ### Team members
 
@@ -18,7 +18,8 @@ Questa applicazione web ha come obiettivo il miglioramento dell'organizzazione e
 L'app mette a disposizione dei residenti delle funzionalità per la prenotazione delle aule e per la visualizzazione delle notizie pubblicate dai club e dalla direzione della struttura.
 
 ### Links 
-* **Apiary**:
+Nota: nella documentazione delle API abbiamo fatto talvolta uso di specifiche OpenAPI che non sono ancora supportate da Apiary. 
+* **Apiary**: https://nextapp1.docs.apiary.io/
 * **Heroku**:
 * **Product backlog**: https://docs.google.com/spreadsheets/d/102tYKUlZ8sIwR-bB2-5kJoyR-t58lZUs3v4KLJqFwPY/edit?usp=sharing
 
