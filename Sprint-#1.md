@@ -36,7 +36,7 @@ Il deploy su Heroku è previsto per il secondo sprint.
 
 ## Sprint retrospective
 
-Come già detto, durante questo primo sprint abbiamo trovato diverse difficoltà. Ci riteniamo comunque soddisfatti in quanto siamo riusciti a implementare tutte le user story nonostante il minor tempo a disposizione rispetto a quello che pensavamo di poter devolvere alla realizzazione del progetto. Nel meeting iniziale del secondo sprint dovremo quindi stare attenti a non sovrastimare la nostra velocity. Un altro aspetto che dovremo sicuramente migliorare nel secondo sprint sono i daily meeting con tutti i membri del team. 
+Come già detto, durante questo primo sprint abbiamo trovato diverse difficoltà. Ci riteniamo comunque soddisfatti in quanto siamo riusciti a implementare completamente (quasi) tutte le user story nonostante il minor tempo a disposizione rispetto a quello che pensavamo di poter devolvere alla realizzazione del progetto. Nel meeting iniziale del secondo sprint dovremo quindi stare attenti a non sovrastimare la nostra velocity. Un altro aspetto che dovremo sicuramente migliorare nel secondo sprint sono i daily meeting con tutti i membri del team. 
 
 Di grande utilità è stata invece la pianificazione iniziale e il continuo tracking del lavoro svolto e da svolgere tramite strumenti come la Project Board a lo sprint backlog. Questi strumenti sono risultati fondamentali per avere sempre chiara quale fosse la situazione complessiva in ogni momento.
 
