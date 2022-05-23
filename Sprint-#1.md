@@ -21,8 +21,8 @@ A causa dei suddetti impegni, il lavoro svolto durante la prima settimana dello 
 
 ## Sprint planning 
 
-* **Sprint Backlog**: 
-* **Project Board**: [https://github.com/FrancescoGentile/nextapp/projects/1](https://github.com/FrancescoGentile/nextapp/projects/1)
+* **Sprint Backlog**: https://docs.google.com/spreadsheets/d/1H1buuOZqKi4FblHcf7tgSFwtTg6U3noEZI7x69dnL0E/edit?usp=sharing
+* **Project Board**: https://github.com/FrancescoGentile/nextapp/projects/1
 
 ## Test cases 
 Di seguito è fornito il link del Google Sheet con la descrizione dei test che saranno poi implementati nel corso del secondo sprint.
@@ -35,6 +35,7 @@ Le indicazioni per far partire il web server e il frontend si trovano rispettiva
 Il deploy su Heroku è previsto per il secondo sprint. 
 
 ## Sprint retrospective
+
 Come già detto, durante questo primo sprint abbiamo trovato diverse difficoltà. Ci riteniamo comunque soddisfatti in quanto siamo riusciti a implementare tutte le user story nonostante il minor tempo a disposizione rispetto a quello che pensavamo di poter devolvere alla realizzazione del progetto. Nel meeting iniziale del secondo sprint dovremo quindi stare attenti a non sovrastimare la nostra velocity. Un altro aspetto che dovremo sicuramente migliorare nel secondo sprint sono i daily meeting con tutti i membri del team. 
 
 Di grande utilità è stata invece la pianificazione iniziale e il continuo tracking del lavoro svolto e da svolgere tramite strumenti come la Project Board a lo sprint backlog. Questi strumenti sono risultati fondamentali per avere sempre chiara quale fosse la situazione complessiva in ogni momento.
@@ -43,7 +44,7 @@ Infine, per il secondo sprint abbiamo come obiettivo quello di lavorare anche su
 
 ## Product backlog refinement
 
-* **Product backlog**: 
+* **Product backlog**: https://docs.google.com/spreadsheets/d/102tYKUlZ8sIwR-bB2-5kJoyR-t58lZUs3v4KLJqFwPY/edit?usp=sharing
 
 Nel selezionare quali user story implementare in questo primo sprint abbiamo seguito le priorità che erano state assegnate. Abbiamo soltanto modificato la priorità di alcune user story: _eliminazione account_ (id: 5), _rimozione utente_ (id: 6), _visualizza info utente_ (id: 8), _rimozione sys-admin_ (id: 10). Tale scelta è motivata dal fatto che l'implementazione di tali user story è strettamente legata a quella dei moduli realizzati in questo sprint. Rispettare interamente le priorità assegnate avrebbe significato lasciare incompleti tali moduli e avere un modulo ```club``` con poche funzionalità (per di più incomplete). 
 
