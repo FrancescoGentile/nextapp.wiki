@@ -57,7 +57,7 @@ root
 |   |   |   |   | - application 
 |   |   |   |   |   | - rest // folder contenente gli HTTP endpoint
 |   |   |   |   | - domain
-|   |   |   |   |   | - errors // errori emessi da questo modulo
+|   |   |   |   |   | - errors // errori emessi o ricevuti da questo modulo
 |   |   |   |   |   | - events 
 |   |   |   |   |   | - models // domain enities
 |   |   |   |   |   | - ports // definizione delle port come interfacce
@@ -71,13 +71,11 @@ root
 
 ### Branching strategy 
 
-Il branch principale è il branch _main_ che contiene la versioni del frontend e del backend pronte per il deploy. Vi sono poi altri due long-lived branch, chiamati _frontend_ e _backend_, i quali contengono rispettivamente il codice del frontend e del backend non ancora pronto per essere rilasciato. 
+La branching strategy utilizzata rispecchia la struttura dei file usata per organizzare la repository (e quindi l'architettura stessa del progetto). In particolare, il branch principale è il _main_ che contiene le versioni del frontend e del backend pronte per il deploy. Vi sono poi altri due long-lived branch, chiamati _frontend_ e _backend_, i quali contengono rispettivamente il codice del frontend e del backend non ancora pronto per essere rilasciato. 
 
 Qualora sia necessario aggiungere nuove feature al frontend, viene creato un branch feature a partire dal _frontend_. Una volta terminata e verificata l'implementazione della feature, viene fatto il merge del branch feature sul branch _frontend_. 
 
-La strategia adottata per il backend rispecchia la modularità della sua architettura. In particolare, ogni modulo del backend ha un proprio long-lived branch (chiamato _branch-module_ dove module corrisponde al nome di quel modulo) che contiene il codice relativo a quel modulo. Qualora si voglia aggiungere una nuova feature a tale modulo, si procede tramite branch feature come per il frontend. Fa eccezione il _backend-common_ in quanto, date le sue "dimensioni ridotte", abbiamo considerato sufficiente fare il commit di nuovi modelli direttamente sul branch stesso.
-
-Quando si ritiene che il codice di un modulo possa essere reso disponibile all'intero backend, viene fatto il merge del _branch-module_ sul _backend_. 
+Per il backend, invece, ogni modulo ha un proprio long-lived branch (chiamato _branch-module_ dove module corrisponde al nome di quel modulo) che contiene il codice relativo a quel modulo. Qualora si voglia aggiungere una nuova feature a tale modulo, si procede tramite branch feature come per il frontend. Fanno eccezione il modulo gateway e common, in quanto abbiamo ritenuto più comodo fare commit direttamente sul rispettivo branch date le loro ridotte funzionalità. Quando si ritiene che il codice di un modulo possa essere reso disponibile all'intero backend, viene fatto il merge del _branch-module_ sul _backend_. 
 
 ### 'Done' definition
 
@@ -92,5 +90,5 @@ Per la definizione di 'done' abbiamo preso come riferimento quelle fornite dai s
 7. Codice rilasciato sul branch _main_
 
 **Nota**. Nello sprint #1, i test non sono stati implementati ma soltano descritti in un Google Sheet. Per questo motivo, i punti 3 e 4 vengono sostituiti dai due punti seguenti:
-1. Test funzionali descritti da un membro del team (diverso da chi ha realizzato il relativo codice)
-2. Documentazione test revisionata dal creatore del codice 
+1. Test funzionali descritti
+2. Documentazione test revisionata da un membro del team diverso da chi l'ha scritta
