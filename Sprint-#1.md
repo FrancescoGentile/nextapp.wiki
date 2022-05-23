@@ -1,4 +1,4 @@
-#ù Sprint Goal 
+# Sprint Goal 
 Gli obiettivi di questo primo sprint sono stati: 
 1. implementare l'architettura di base del web service;
 2. implementare l'autenticazione tramite JWT;
@@ -12,14 +12,15 @@ In altri termini, facendo riferimento all'architettura descritta nella Wiki-Home
 
 ***
 
+# Sprint 
+Il lavoro in 
+
 
 ## Sprint planning 
 * **Sprint Backlog**:
 * **Project Board**: 
 
-
 ***
-
 
 ## Product backlog refinement
 * **Product backlog**: 
