@@ -13,6 +13,10 @@
 
 ### Project idea 
 
+Questa applicazione web ha come obiettivo il miglioramento dell'organizzazione e delle comunicazioni interne allo studentato Nest Trento. 
+
+L'app mette a disposizione dei residenti delle funzionalità per la prenotazione delle aule e per la visualizzazione delle notizie pubblicate dai club e dalla direzione della struttura.
+
 ### Links 
 * **Apiary**:
 * **Heroku**:
