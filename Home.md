@@ -20,7 +20,7 @@ L'app mette a disposizione dei residenti delle funzionalità per la prenotazione
 ### Links 
 * **Apiary**:
 * **Heroku**:
-* **Product backlog**:
+* **Product backlog**: https://docs.google.com/spreadsheets/d/102tYKUlZ8sIwR-bB2-5kJoyR-t58lZUs3v4KLJqFwPY/edit?usp=sharing
 
 
 ***
