@@ -56,6 +56,7 @@ root
 |   | - rush.json // file per la gestione della monorepo
 |   | - src // folder con il codice sorgente del backend
 |   |   | - common // package contente modelli comuni a tutto il backend (errori, eventi, user-id)
+|   |   | - gateway // modulo che si occupa di inizializzare il server, il router centrale e i vari moduli
 |   |   | - modules // folder contenente i diversi service
 |   |   |   | - user // service per la gestione degli utenti e l'autenticazione 
 |   |   |   |   | - application 
