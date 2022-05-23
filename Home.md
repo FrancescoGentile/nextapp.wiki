@@ -82,6 +82,8 @@ Qualora sia necessario aggiungere nuove feature al frontend, viene creato un bra
 
 Per il backend, invece, ogni modulo ha un proprio long-lived branch (chiamato _branch-module_ dove module corrisponde al nome di quel modulo) che contiene il codice relativo a quel modulo. Qualora si voglia aggiungere una nuova feature a tale modulo, si procede tramite branch feature come per il frontend. Fanno eccezione il modulo gateway e common, in quanto abbiamo ritenuto più comodo fare commit direttamente sul rispettivo branch date le loro ridotte funzionalità. Quando si ritiene che il codice di un modulo possa essere reso disponibile all'intero backend, viene fatto il merge del _branch-module_ sul _backend_. 
 
+Nota: alcuni branch feature sono stati eliminati in quanto non avevamo visto la nota che indicava di non eliminarli.
+
 ### 'Done' definition
 
 Per la definizione di 'done' abbiamo preso come riferimento quelle fornite dai seguenti siti: [Boost](https://www.boost.co.nz/blog/2019/05/definition-of-done-examples-and-tips), [Apiumhub](https://apiumhub.com/tech-blog-barcelona/definition-of-done-examples-software-projects/), [LeadingAgile](https://www.leadingagile.com/2017/02/definition-of-done/).
