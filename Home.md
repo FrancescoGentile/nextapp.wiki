@@ -57,19 +57,24 @@ root
 |   | - src // folder con il codice sorgente del backend
 |   |   | - common // package contente modelli comuni a tutto il backend (errori, eventi, user-id)
 |   |   | - gateway // modulo che si occupa di inizializzare il server, il router centrale e i vari moduli
+|   |   |   | - src
+|   |   |   |   | - index.ts // inizializzazione del server
+|   |   |   |   | - room.ts // inizializzazione del modulo room
+|   |   |   |   | - user.ts // inizializzazione del modulo user
 |   |   | - modules // folder contenente i diversi service
 |   |   |   | - user // service per la gestione degli utenti e l'autenticazione 
-|   |   |   |   | - application 
-|   |   |   |   |   | - rest // folder contenente gli HTTP endpoint
-|   |   |   |   | - domain
-|   |   |   |   |   | - errors // errori emessi o ricevuti da questo modulo
-|   |   |   |   |   | - events 
-|   |   |   |   |   | - models // domain enities
-|   |   |   |   |   | - ports // definizione delle port come interfacce
-|   |   |   |   |   | - services // implementazione delle input port
-|   |   |   |   | - infrastructure // implementazione delle driven port
-|   |   |   |   |   | - repository 
-|   |   |   |   |   | - broker  
+|   |   |   |   | - src
+|   |   |   |   |   | - application 
+|   |   |   |   |   |   | - rest // folder contenente gli HTTP endpoint
+|   |   |   |   |   | - domain
+|   |   |   |   |   |   | - errors // errori restituiti da questo modulo
+|   |   |   |   |   |   | - events // eventi emessi o ascoltati da questo modulo
+|   |   |   |   |   |   | - models // domain enities
+|   |   |   |   |   |   | - ports // definizione delle port come interfacce
+|   |   |   |   |   |   | - services // implementazione delle input port
+|   |   |   |   |   | - infrastructure // implementazione delle driven port
+|   |   |   |   |   |   | - repository 
+|   |   |   |   |   |   | - broker  
 |   |   |   | - room // service per la gestione delle stanze e la loro prenotazione 
 |   |   |   | - club // service per la gestione dei blub e dei channel
 ```
