@@ -78,6 +78,8 @@ Database:
 Sviluppo API:
 * Node.js
 * Express
+* TypeScript
+* JSON Web Token
 Frontend:
 * Vue
 * Bootsrap
