@@ -57,3 +57,30 @@ Oltre a queste nuove user story è stata anche ampliata la user story _credentia
 
 ## Sprint retrospective
 Durante questo sprint siamo riusciti a lavorare in modo più costante e continuativo rispetto al primo, ma abbiamo avuto lo stesso diversi problemi. In particolare la quantità di user story scelte è stata troppo elevata per le due settimane dello sprint e ci siamo quindi ritrovati ad essere indietro rispetto ai piani originali. Abbiamo inoltre notato come la mancanza di comunicazione di persona a causa di impegni di tirocinio abbia reso più complessa e lenta la comunicazione all'interno del gruppo. Nonostante questo la maggior parte delle funzionalità è stata implementata quindi possiamo ritenerci complessivamente soddisfatti.
+
+# Sezione finale
+## Diagramma infrastrutturale del deploy finale
+L'infrastruttura scelta è stata simile a quella affrontata a lezione. La project architecture è descritta dall'illustrazione che segue:
+![model](https://user-images.githubusercontent.com/75367744/172454744-e27d585f-b9f7-4918-8ec2-bf35860d2abc.png)
+
+* **Web Front-end**: Vue - Bootstrap
+* **Web Service**: Node.js
+* **Persistent layer**: Neo4j
+* La fase implementativa è stata portata a termine seguendo la metodologia Agile SCRUM
+
+## CI/CD
+La nostra CI/CD è assente, in quanto il deploy avviene manualmente su Linode. Il motivo per cui è stato scelto di impiegare Linode, è stata l'impossibilità di effettuare il deployment su Heroku dato il tempo di timeout troppo breve.
+
+## Stack tecnologico utilizzato
+Database:
+* Neo4j usato in cloud tramite AuraDB
+Sviluppo API:
+* Node.js
+* Express
+Frontend:
+* Vue
+* Bootsrap
+
+## Conclusioni
+A valle di questo secondo sprint, il team ritiene che la propria performance sia risultata sqilibrata tra i membri, sia a causa delle competenze personali che a causa del tempo dedicato al progetto. Complessivamente, non ci riteniamo soddisfatti del risultato finale ottenuto. 
+I membri che hanno presentato queste carenze, le riconoscono e si impegnano a colmarle in un prossimo futuro.
