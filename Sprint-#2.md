@@ -23,7 +23,7 @@ La scelta fatta durante il primo sprint di focalizzarci ognuno su una parte del 
 
 ## Sprint planning 
 
-* **Sprint Backlog**: 
+* **Sprint Backlog**: https://docs.google.com/spreadsheets/d/1XMlw7JZYBsl0sBiv9ZvHVVY7eNp2yl26hzW_aeeilDY/edit?usp=sharing
 * **Project Board**: https://github.com/FrancescoGentile/nextapp/projects/1
 
 ## Test cases 
@@ -38,12 +38,12 @@ Oltre ai test automatici realizzati con jest e supertest, abbiamo anche effettua
 Le indicazioni per far partire il web server e il frontend si trovano rispettivamente nel README.md dei folder ```backend``` e ```frontend``` della root directory.
 
 Link heroku:
-* API:
-* Client:  
+* API: http://139.162.191.228:8080
+* Client: https://nextapp-client.herokuapp.com
 
 ## Product backlog refinement
 
-* **Product backlog**: 
+* **Product backlog**: https://docs.google.com/spreadsheets/d/102tYKUlZ8sIwR-bB2-5kJoyR-t58lZUs3v4KLJqFwPY/edit?usp=sharing
 
 Le user story scelte seguono le priorità che erano state inizialmente assegnate e risultano quindi essere quelle appartenenti alle epic **Club**, **Events** e **News**.
 
