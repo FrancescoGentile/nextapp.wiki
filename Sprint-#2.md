@@ -37,11 +37,6 @@ Link heroku:
 * API:
 * Client:  
 
-
-## Sprint retrospective
-Durante questo sprint siamo riusciti a lavorare in modo più costante e continuativo rispetto al primo, ma abbiamo avuto lo stesso diversi problemi. In particolare la quantità di user story scelte è stata troppo elevata per le due settimane dello sprint e ci siamo quindi ritrovati ad essere indietro rispetto ai piani. Nonostante questo la maggior parte delle funzionalità è stata implementata quindi possiamo ritenerci complessivamente soddisfatti
-
-
 ## Product backlog refinement
 
 * **Product backlog**: 
@@ -55,3 +50,6 @@ Sono quindi state inserite le user story _aggiungi dispositivo da notificare_ (i
 
 Si è deciso inoltre di ampliare alcune delle funzionalità già presenti nel primo sprint. In particolare è stata aggiunta la possibilità per l'utente di avere più indirizzi email associati ad uno stesso profilo con le user story _aggiungi email_ (id: 57) _setta email come principale_ (id: 58) e _rimuovi email_ (id: 59).
 Oltre a queste nuove user story è stata anche ampliata la user story _credential change__ (id: 3) aggiungendo il recupero password tramite email nel caso questa venisse dimenticata.
+
+## Sprint retrospective
+Durante questo sprint siamo riusciti a lavorare in modo più costante e continuativo rispetto al primo, ma abbiamo avuto lo stesso diversi problemi. In particolare la quantità di user story scelte è stata troppo elevata per le due settimane dello sprint e ci siamo quindi ritrovati ad essere indietro rispetto ai piani originali. Abbiamo inoltre notato come la mancanza di comunicazione di persona a causa di impegni di tirocinio abbia reso più complessa e lenta la comunicazione all'interno del gruppo. Nonostante questo la maggior parte delle funzionalità è stata implementata quindi possiamo ritenerci complessivamente soddisfatti.
