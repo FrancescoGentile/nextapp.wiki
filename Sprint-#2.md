@@ -60,7 +60,7 @@ Durante questo sprint siamo riusciti a lavorare in modo più costante e continua
 
 # Sezione finale
 ## Diagramma infrastrutturale del deploy finale
-L'infrastruttura scelta è stata simile a quella affrontata a lezione. La project architecture è descritta dall'illustrazione che segue:
+L'infrastruttura scelta è stata simile a quella affrontata a lezione. La project architecture è descritta da quanto segue:
 ![model](https://user-images.githubusercontent.com/75367744/172454744-e27d585f-b9f7-4918-8ec2-bf35860d2abc.png)
 
 * **Web Front-end**: Vue - Bootstrap
