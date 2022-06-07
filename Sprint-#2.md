@@ -32,7 +32,7 @@ In questo secondo sprint ci siamo dati l'obiettivo di implementare un numero di 
 
 Oltre ai test automatici realizzati con jest e supertest, abbiamo anche effettuato human testing. Questa tiplogia di testing è stata utile per verificare la correttezza di quelle funzionalità del web server che non siamo riusciti a testare in modo automatico o il cui testing automatizzato sarebbe stato troppo complesso (ad esempio, il testing dell'interazione tra moduli). La revisione del codice da parte degli altri membri del team è stata anche utile per suggerire soluzioni alternative e/o più efficienti per la realizzazione di quella parte di codice.
 
-* **Descrizione test**: 
+* **Descrizione test**: https://docs.google.com/spreadsheets/d/1a0zUoOo6z4vUyDxScfq5RUR5aljlF3b1Hn2mrp07xx0/edit?usp=sharing
 
 ## Sprint Demo
 Le indicazioni per far partire il web server e il frontend si trovano rispettivamente nel README.md dei folder ```backend``` e ```frontend``` della root directory.
