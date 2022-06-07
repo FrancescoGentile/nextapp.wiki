@@ -64,14 +64,14 @@ root
 |   |   |   |   | - user.ts // inizializzazione del modulo user
 |   |   | - modules // folder contenente i diversi service
 |   |   |   | - user // service per la gestione degli utenti e l'autenticazione 
-|   |   |   |   | - package.json // each module has its dependencies
-|   |   |   |   | - tsconfig.json // typescript settings for testing
-|   |   |   |   | - tsconfig.build.json // typescript settings for building
+|   |   |   |   | - package.json // ogni modulo ha le proprie dependency
+|   |   |   |   | - tsconfig.json // typescript settings per il testing
+|   |   |   |   | - tsconfig.build.json // typescript settings per il building
 |   |   |   |   | - tests
 |   |   |   |   |   | - integration // integration tests
-|   |   |   |   |   |   | - init_app // initialize the server
-|   |   |   |   |   |   | - init_db // initialize the test database
-|   |   |   |   |   |   | - ... // other tests
+|   |   |   |   |   |   | - init_app // metodi per inizializzare il server (da usare con supertest)
+|   |   |   |   |   |   | - init_db // metodi per inizializzare il database per il testing
+|   |   |   |   |   |   | - ... // file contenenti le test suite
 |   |   |   |   | - src
 |   |   |   |   |   | - application 
 |   |   |   |   |   |   | - rest // folder contenente gli HTTP endpoint
