@@ -69,7 +69,8 @@ L'infrastruttura scelta è stata simile a quella affrontata a lezione. La projec
 * La fase implementativa è stata portata a termine seguendo la metodologia Agile SCRUM
 
 ## CI/CD
-La nostra CI/CD è assente, in quanto il deploy avviene manualmente su Linode. Il motivo per cui è stato scelto di impiegare Linode, è stata l'impossibilità di effettuare il deployment su Heroku dato il tempo di timeout troppo breve.
+La nostra CI/CD è assente, in quanto il deploy avviene manualmente su Linode. 
+Il motivo per cui è stato scelto di impiegare Linode, è stata l'impossibilità di effettuare il deployment su Heroku dato il tempo di timeout troppo breve.
 
 ## Stack tecnologico utilizzato
 Database:
@@ -83,4 +84,5 @@ Frontend:
 
 ## Conclusioni
 A valle di questo secondo sprint, il team ritiene che la propria performance sia risultata sqilibrata tra i membri, sia a causa delle competenze personali che a causa del tempo dedicato al progetto. Complessivamente, non ci riteniamo soddisfatti del risultato finale ottenuto. 
+
 I membri che hanno presentato queste carenze, le riconoscono e si impegnano a colmarle in un prossimo futuro.
