@@ -28,6 +28,10 @@ La scelta fatta durante il primo sprint di focalizzarci ognuno su una parte del 
 
 ## Test cases 
 
+In questo secondo sprint ci siamo dati l'obiettivo di implementare un numero di test adeguato per verificare che le funzionalità del web server fossero implementate nel modo giusto. Data la modularità dell'applicazione, abbiamo deciso di implementare per ogni modulo test separati che possono essere trovati sotto la cartella ```tests``` di ciascuno di essi. L'architettura esagonale prevederebbe di implementare unit test per ciascuna delle sue parti (business logic, inbound adapters e outbound adapters) utilizzando dei mockup per simulare una delle parti (ad esempio, per testare un servizio della business logic si dvrebbe creare un mockup degli outbound adapters usati). Tuutavia, dal monento che le funzionalità implementate non sono poche, tale modalità di testing ci avrebbe portato via troppo tempo. Ci siamo pertanto limitati all'implementazione di integration tests, asscurandoci così che l'interazione di tutte le parti all'interno di ciascun modulo fosse corretta. Seguendo le buone pratiche di testing, abbiamo realizzato questi ultimi in modo tale che non ci fossero dipendenze tra di essi. Abbiamo quindi creato un'istanza del database solo per il testing (sempre su AuraDB) e ogni test suite inizializza tale database con i dati necessari per eseguire i test al suo interno (anche i test all'interno della stessa test suite sono indipendenti). 
+
+Oltre ai test automatici realizzati con jest e supertest, abbiamo anche effettuato human testing. Questa tiplogia di testing è stata utile per verificare la correttezza di quelle funzionalità del web server che non siamo riusciti a testare in modo automatico o il cui testing automatizzato sarebbe stato troppo complesso (ad esempio, il testing dell'interazione tra moduli). La revisione del codice da parte degli altri membri del team è stata anche utile per suggerire soluzioni alternative e/o più efficienti per la realizzazione di quella parte di codice.
+
 * **Descrizione test**: 
 
 ## Sprint Demo
