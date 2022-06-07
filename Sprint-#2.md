@@ -70,7 +70,7 @@ L'infrastruttura scelta è stata simile a quella affrontata a lezione. La projec
 
 ## CI/CD
 La nostra CI/CD è assente, in quanto il deploy avviene manualmente su Linode. 
-Il motivo per cui è stato scelto di impiegare Linode, è stata l'impossibilità di effettuare il deployment su Heroku dato il tempo di timeout troppo breve.
+Il motivo per cui è stato scelto di impiegare Linode, è stata l'impossibilità di effettuare il deployment su Heroku. Questo in quanto Heroku applica un timeout durante il processo di deployment e la quantità di dependency era troppo grande per poter essere installata prima del timeout. 
 
 ## Stack tecnologico utilizzato
 Database:
