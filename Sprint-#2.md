@@ -56,7 +56,7 @@ Si è deciso inoltre di ampliare alcune delle funzionalità già presenti nel pr
 Oltre a queste nuove user story è stata anche ampliata la user story _credential change__ (id: 3) aggiungendo il recupero password tramite email nel caso questa venisse dimenticata.
 
 ## Sprint retrospective
-Durante questo sprint siamo riusciti a lavorare in modo più costante e continuativo rispetto al primo, ma abbiamo avuto lo stesso diversi problemi. In particolare la quantità di user story scelte è stata troppo elevata per le due settimane dello sprint e ci siamo quindi ritrovati ad essere indietro rispetto ai piani originali. Abbiamo inoltre notato come la mancanza di comunicazione di persona a causa di impegni di tirocinio abbia reso più complessa e lenta la comunicazione all'interno del gruppo. Nonostante questo la maggior parte delle funzionalità è stata implementata quindi possiamo ritenerci complessivamente soddisfatti.
+Durante questo sprint la quantità di user story scelte è stata troppo elevata per le due settimane dello sprint e ci siamo quindi ritrovati ad essere indietro rispetto ai piani originali questo anche a causa di una mancanza di ore dedicate al progetto da parte di alcuni membri. Questo è stato esacerbato anche dalla mancanza di comunicazione di persona a causa di impegni di tirocinio che ha reso più complessa e lenta la comunicazione all'interno del gruppo. Nonostante non possiamo ritenerci troppo soddisfatti del risultato finale, la quantità di competenze acquisite da parte dei membri è stata soddisfacente.
 
 # Sezione finale
 ## Diagramma infrastrutturale del deploy finale
@@ -87,6 +87,6 @@ Frontend:
 * Bootsrap
 
 ## Conclusioni
-A valle di questo secondo sprint, il team ritiene che la propria performance sia risultata sqilibrata tra i membri, sia a causa delle competenze personali che a causa del tempo dedicato al progetto. Complessivamente, non ci riteniamo soddisfatti del risultato finale ottenuto. 
+A valle di questo secondo sprint, il team ritiene che la propria performance sia risultata squilibrata tra i membri, sia a causa delle competenze personali che a causa del tempo dedicato al progetto. Complessivamente, non ci riteniamo soddisfatti del risultato finale ottenuto. 
 
 I membri che hanno presentato queste carenze, le riconoscono e si impegnano a colmarle in un prossimo futuro.
