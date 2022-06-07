@@ -75,11 +75,13 @@ Il motivo per cui è stato scelto di impiegare Linode, è stata l'impossibilità
 ## Stack tecnologico utilizzato
 Database:
 * Neo4j usato in cloud tramite AuraDB
+
 Sviluppo API:
 * Node.js
 * Express
 * TypeScript
 * JSON Web Token
+
 Frontend:
 * Vue
 * Bootsrap
