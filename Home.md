@@ -64,6 +64,14 @@ root
 |   |   |   |   | - user.ts // inizializzazione del modulo user
 |   |   | - modules // folder contenente i diversi service
 |   |   |   | - user // service per la gestione degli utenti e l'autenticazione 
+|   |   |   |   | - package.json // each module has its dependencies
+|   |   |   |   | - tsconfig.json // typescript settings for testing
+|   |   |   |   | - tsconfig.build.json // typescript settings for building
+|   |   |   |   | - tests
+|   |   |   |   |   | - integration // integration tests
+|   |   |   |   |   |   | - init_app // initialize the server
+|   |   |   |   |   |   | - init_db // initialize the test database
+|   |   |   |   |   |   | - ... // other tests
 |   |   |   |   | - src
 |   |   |   |   |   | - application 
 |   |   |   |   |   |   | - rest // folder contenente gli HTTP endpoint
@@ -77,7 +85,8 @@ root
 |   |   |   |   |   |   | - repository 
 |   |   |   |   |   |   | - broker  
 |   |   |   | - room // service per la gestione delle stanze e la loro prenotazione 
-|   |   |   | - club // service per la gestione dei club e dei channel (sprint 2)
+|   |   |   | - channel // service per la gestione dei club e dei channel (sprint 2)
+|   |   |   | - messenger // service per l'invio delle email e delle web notification
 ```
 
 ### Branching strategy 
