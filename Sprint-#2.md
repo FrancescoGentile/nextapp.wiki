@@ -38,7 +38,7 @@ Oltre ai test automatici realizzati con jest e supertest, abbiamo anche effettua
 Le indicazioni per far partire il web server e il frontend si trovano rispettivamente nel README.md dei folder ```backend``` e ```frontend``` della root directory.
 
 Link heroku:
-* API: http://139.162.191.228:8080
+* API: https://nextapp.site
 * Client: https://nextapp-client.herokuapp.com
 
 ## Product backlog refinement
